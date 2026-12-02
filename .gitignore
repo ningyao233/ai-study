@@ -1,0 +1,21 @@
+# Python 虚拟环境与缓存（绝不上传到 GitHub）
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE 个人配置
+.idea/
+.vscode/
+
+# 操作系统垃圾文件
+.DS_Store
+Thumbs.db
+
+# 后续 PyTorch 数据集与权重文件（体积太大，不直接塞进 Git）
+*.pt
+*.pth
+*.ckpt
+data/
+checkpoints/

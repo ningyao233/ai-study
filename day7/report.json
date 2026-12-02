@@ -1,0 +1,7 @@
+{
+  "valid_count": 3,
+  "skipped_count": 2,
+  "feasible_count": 2,
+  "best_plan": "方案B",
+  "best_cost": 45.0
+}
